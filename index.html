@@ -547,7 +547,6 @@ footer{background:var(--brun);padding:56px 52px 28px}
 }
 
 
-/* ══ QUI SOMMES-NOUS ══ */
 #page-quisommes{background:var(--blanc)}
 .qsn-hero{background:linear-gradient(135deg,var(--brun) 0%,#3a2218 100%);padding:140px 52px 80px;position:relative;overflow:hidden}
 .qsn-hero::before{content:'';position:absolute;top:-80px;right:-80px;width:480px;height:480px;background:radial-gradient(circle,rgba(212,160,23,0.12),transparent 65%);pointer-events:none}
@@ -559,8 +558,7 @@ footer{background:var(--brun);padding:56px 52px 28px}
 .qwhy-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
 .qwhy-card{background:white;border-radius:14px;padding:28px 24px;border:1.5px solid var(--gris-border);transition:all 0.22s}
 .qwhy-card:hover{border-color:var(--terre);transform:translateY(-3px);box-shadow:0 10px 30px rgba(196,98,45,0.09)}
-.qwc-ico{font-size:2rem;margin-bottom:14px}
-.qwc-title{font-size:0.97rem;font-weight:800;color:var(--brun);margin-bottom:10px}
+.qwc-ico{font-size:2rem;margin-bottom:14px}.qwc-title{font-size:0.97rem;font-weight:800;color:var(--brun);margin-bottom:10px}
 .qwc-desc{font-size:0.85rem;color:var(--gris);line-height:1.9}
 .vision-block{background:var(--brun);border-radius:16px;padding:44px;position:relative;overflow:hidden}
 .vision-block::before{content:'';position:absolute;top:-60px;right:-60px;width:320px;height:320px;background:radial-gradient(circle,rgba(212,160,23,0.14),transparent 65%);pointer-events:none}
@@ -576,36 +574,71 @@ footer{background:var(--brun);padding:56px 52px 28px}
 .mission-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:36px 30px;transition:all 0.22s}
 .mission-card:hover{background:rgba(255,255,255,0.09);border-color:rgba(232,184,32,0.3)}
 .mc-num{font-size:0.62rem;font-weight:800;text-transform:uppercase;letter-spacing:0.16em;color:rgba(232,184,32,0.45);margin-bottom:14px}
-.mc-ico{font-size:2.4rem;margin-bottom:18px}
-.mc-title{font-size:1.1rem;font-weight:800;color:white;line-height:1.3;margin-bottom:14px}
-.mc-title em{color:var(--or-vif);font-style:normal}
-.mc-desc{font-size:0.87rem;color:rgba(255,255,255,0.55);line-height:2}
+.mc-ico{font-size:2.4rem;margin-bottom:18px}.mc-title{font-size:1.1rem;font-weight:800;color:white;line-height:1.3;margin-bottom:14px}
+.mc-title em{color:var(--or-vif);font-style:normal}.mc-desc{font-size:0.87rem;color:rgba(255,255,255,0.55);line-height:2}
 .valeurs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:44px}
 .valeur-card{background:white;border-radius:14px;padding:28px 22px;border:1.5px solid var(--gris-border);transition:all 0.22s}
 .valeur-card:hover{border-color:var(--terre);transform:translateY(-3px);box-shadow:0 10px 30px rgba(196,98,45,0.09)}
-.vc-ico{font-size:2rem;margin-bottom:14px}
-.vc-name{font-size:1rem;font-weight:800;color:var(--brun);margin-bottom:10px}
+.vc-ico{font-size:2rem;margin-bottom:14px}.vc-name{font-size:1rem;font-weight:800;color:var(--brun);margin-bottom:10px}
 .vc-desc{font-size:0.83rem;color:var(--gris);line-height:1.9}
 .aventure-grid{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;max-width:920px;margin:0 auto}
 .aventure-card{background:white;border-radius:14px;padding:24px 20px;border:1.5px solid var(--gris-border);flex:1;min-width:190px;max-width:240px;transition:all 0.22s}
 .aventure-card:hover{border-color:var(--terre);transform:translateY(-3px);box-shadow:0 8px 24px rgba(196,98,45,0.09)}
-.ac-ico{font-size:1.8rem;margin-bottom:10px}
-.ac-title{font-size:0.9rem;font-weight:800;color:var(--brun);margin-bottom:7px}
+.ac-ico{font-size:1.8rem;margin-bottom:10px}.ac-title{font-size:0.9rem;font-weight:800;color:var(--brun);margin-bottom:7px}
 .ac-desc{font-size:0.77rem;color:var(--gris);line-height:1.85;margin-bottom:14px}
 .ac-btn{display:inline-block;font-size:0.77rem;font-weight:700;color:var(--terre);cursor:pointer}
 #page-abonnements,#page-paiement{background:var(--blanc)}
+.auth-overlay{display:none;position:fixed;inset:0;z-index:800;background:rgba(26,18,8,0.65);backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:20px}
+.auth-overlay.open{display:flex}
+.auth-sheet{background:white;border-radius:20px;width:100%;max-width:500px;max-height:92vh;overflow-y:auto;box-shadow:0 32px 80px rgba(44,26,14,0.22)}
+.auth-header{padding:28px 28px 0;display:flex;align-items:flex-start;justify-content:space-between}
+.auth-close{width:34px;height:34px;background:var(--creme);border:none;border-radius:50%;font-size:1rem;color:var(--gris);cursor:pointer}
+.auth-tabs{display:flex;border-bottom:2px solid var(--gris-border);margin:18px 28px 0}
+.auth-tab{flex:1;padding:10px 0;font-size:0.88rem;font-weight:700;color:var(--gris-light);background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-2px;font-family:inherit;cursor:pointer;transition:all 0.2s}
+.auth-tab.active{color:var(--terre);border-bottom-color:var(--terre)}
+.auth-body{padding:22px 28px 28px}
+.auth-form{display:flex;flex-direction:column;gap:13px}
+.af{display:flex;flex-direction:column;gap:5px}
+.af label{font-size:0.67rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--gris)}
+.af input,.af select{background:var(--creme);border:1.5px solid var(--gris-border);border-radius:8px;padding:11px 14px;font-family:inherit;font-size:0.87rem;color:var(--texte);outline:none;transition:border-color 0.2s;width:100%;box-sizing:border-box}
+.af input:focus,.af select:focus{border-color:var(--terre)}
+.af-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.role-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.role-card{border:1.5px solid var(--gris-border);border-radius:10px;padding:14px 12px;text-align:center;cursor:pointer;transition:all 0.2s}
+.role-card.sel{border-color:var(--terre);background:rgba(196,98,45,0.06)}
+.role-card input{display:none}
+.rc-ico{font-size:1.5rem;margin-bottom:5px}.rc-lbl{font-size:0.82rem;font-weight:700;color:var(--brun)}
+.rc-sub{font-size:0.68rem;color:var(--gris-light);margin-top:2px}
+.auth-divider{display:flex;align-items:center;gap:12px}
+.auth-divider::before,.auth-divider::after{content:'';flex:1;height:1px;background:var(--gris-border)}
+.auth-divider span{font-size:0.72rem;color:var(--gris-light);font-weight:600}
+.btn-auth{width:100%;padding:13px;border-radius:8px;font-size:0.88rem;font-weight:700;border:none;font-family:inherit;cursor:pointer;transition:all 0.2s}
+.btn-auth.terre{background:var(--terre);color:white}
+.btn-auth.outline{background:white;color:var(--brun);border:1.5px solid var(--gris-border)}
+.auth-note{font-size:0.72rem;color:var(--gris-light);text-align:center;line-height:1.6}
+.auth-success{display:none;text-align:center;padding:28px 10px}
+.auth-success.show{display:block}
+.auth-success-ico{font-size:3rem;margin-bottom:12px}
+.auth-success-title{font-size:1.3rem;font-weight:800;color:var(--brun);margin-bottom:8px}
+.auth-success-sub{font-size:0.84rem;color:var(--gris);line-height:1.7}
+.btn-quisommes{background:transparent;color:var(--brun);padding:8px 16px;border-radius:6px;font-size:0.82rem;font-weight:700;border:1.5px solid var(--brun);font-family:inherit;transition:all 0.2s;white-space:nowrap;cursor:pointer}
+.btn-quisommes:hover{background:var(--brun);color:var(--or-vif)}
+.admin-bar{background:var(--brun);padding:8px 52px;display:flex;align-items:center;justify-content:space-between;position:fixed;top:0;left:0;right:0;z-index:600;transition:transform 0.3s}
+.admin-bar.hidden{transform:translateY(-100%);pointer-events:none}
+.admin-info{font-size:0.72rem;color:rgba(255,255,255,0.55);font-weight:600}
+.admin-info span{color:var(--or-vif);font-weight:700}
+.btn-export{background:var(--or-vif);color:var(--brun);padding:6px 14px;border-radius:5px;font-size:0.75rem;font-weight:800;border:none;cursor:pointer}
 @media(max-width:960px){
-  .qsn-hero{padding:110px 20px 56px}
-  .qwhy-grid,.missions-grid{grid-template-columns:1fr}
-  .vision-block{padding:28px 20px}
-  .vb-stats{gap:18px}
-  .aventure-grid{flex-direction:column;align-items:center}
-  .aventure-card{max-width:100%}
+  .qsn-hero{padding:110px 20px 56px}.qwhy-grid,.missions-grid{grid-template-columns:1fr}
+  .vision-block{padding:28px 20px}.vb-stats{gap:18px}
+  .aventure-grid{flex-direction:column;align-items:center}.aventure-card{max-width:100%}
+  .af-row{grid-template-columns:1fr}.admin-bar{padding:8px 16px;flex-wrap:wrap;gap:6px}
 }
 
 </style>
 </head>
 <body>
+<div class="admin-bar hidden" id="adminBar"><div class="admin-info">Admin &middot; <span id="adminCount">0</span> inscrit(s)</div><div style="display:flex;gap:8px"><button class="btn-export" onclick="exportCSV()">CSV</button><button class="btn-export" style="background:var(--vert);color:white" onclick="exportXLS()">Excel</button><button style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.5);border:none;padding:6px 10px;border-radius:5px;font-size:0.75rem;cursor:pointer" onclick="document.getElementById('adminBar').classList.add('hidden')">x</button></div></div>
 <div class="admin-bar hidden" id="adminBar">
   <div class="admin-info">Admin · <span id="adminCount">0</span> inscrit(s)</div>
   <div style="display:flex;gap:8px">
@@ -683,6 +716,7 @@ footer{background:var(--brun);padding:56px 52px 28px}
         <button class="lang-btn" onclick="setLang('wo')">WO</button>
       </div>
       <button class="btn-quisommes" onclick="showPage('quisommes')">Qui sommes-nous&nbsp;?</button>
+      <button class="btn-login" onclick="showPage('quisommes')">Qui sommes-nous ?</button>
       <button class="btn-login" onclick="openAuth('connexion')">Connexion</button>
       <button class="btn-signup" onclick="openAuth('inscription')">S'inscrire</button>
     </div>
@@ -974,7 +1008,7 @@ footer{background:var(--brun);padding:56px 52px 28px}
     <div class="sec-title">Commence <em>gratuitement</em></div>
     <div class="sec-sub">3 formations offertes pour commencer. Upgrade à tout moment selon ton rythme.</div>
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:32px">
-      <button class="btn-primary" style="font-size:1rem;padding:15px 32px" onclick="showPage('home');setTimeout(function(){document.getElementById('pricing').scrollIntoView({behavior:'smooth'})},100)">Voir tous les plans</button>
+      <button class="btn-primary" style="font-size:1rem;padding:15px 32px" onclick="showPage('abonnements')" data-x="showPage('home');setTimeout(function(){document.getElementById('pricing').scrollIntoView({behavior:'smooth'})},100)">Voir tous les plans</button>
       <button class="btn-secondary" style="font-size:1rem;padding:15px 32px" onclick="showPage('home');setTimeout(function(){document.getElementById('beta').scrollIntoView({behavior:'smooth'})},100)">Rejoindre la bêta gratuite</button>
     </div>
   </section>
@@ -1374,52 +1408,57 @@ renderCourses();
 renderPlans();
 initReveal();
 
-var DB_KEY='competi_db_v1';
-function getDB(){try{return JSON.parse(localStorage.getItem(DB_KEY)||'[]');}catch(e){return[];}}
-function saveDB(d){localStorage.setItem(DB_KEY,JSON.stringify(d));}
-function addUser(u){
-  var db=getDB();u.id=Date.now();
-  u.date=new Date().toLocaleDateString('fr-FR');
-  u.heure=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
-  db.push(u);saveDB(db);
-  var el=document.getElementById('adminCount');if(el)el.textContent=db.length;
-  return db.length;
-}
-
-// ══ AIRTABLE ══
-var AT_TOKEN='patPlsl1XWTVoMKNi.c500243c028e986232d3aad3950cfda09ff65083b030ebe4b376f6e7a395effa';
+var AT_TOKEN='patCcAN1lniLfqIA1.8d3ff28e736a192664f90c9ae4696990db07dff8bd4f9e64bae362a2e9f5a508';
 var AT_BASE='app37gMf5lSn0jpGF';
 var AT_TABLE='Inscrits';
 function sendToAirtable(u){
-  var fields={
-    'Prenom':u.prenom||'','Nom':u.nom||'','Email':u.email||'',
-    'Telephone':u.telephone||'','Pays':u.pays||'','Ville':u.ville||'',
-    'Profil':u.profil||'','Domaine':u.domaine||'','Role':u.role||'',
-    'Date':u.date||'','Source':'Site web beta'
-  };
+  var fields={};
+  fields['Prenom']=u.prenom||'';
+  fields['Nom']=u.nom||'';
+  fields['Email']=u.email||'';
+  fields['Telephone']=u.telephone||'';
+  fields['Pays']=u.pays||'';
+  fields['Ville']=u.ville||'';
+  fields['Profil']=u.profil||'';
+  fields['Domaine']=u.domaine||'';
+  fields['Role']=u.role||'';
+  fields['Date']=u.date||'';
+  fields['Source']='Site web beta';
   fetch('https://api.airtable.com/v0/'+AT_BASE+'/'+encodeURIComponent(AT_TABLE),{
     method:'POST',
     headers:{'Authorization':'Bearer '+AT_TOKEN,'Content-Type':'application/json'},
     body:JSON.stringify({fields:fields})
-  })
-  .then(function(r){return r.json();})
-  .then(function(d){
-    if(d.id){console.log('Airtable OK :',d.id);}
-    else{console.warn('Airtable warning:',JSON.stringify(d));}
-  })
-  .catch(function(e){console.warn('Airtable offline — sauvegarde locale OK');});
+  }).then(function(r){return r.json();})
+  .then(function(d){if(d.id){console.log('Airtable OK',d.id);}else{console.warn('Airtable error',JSON.stringify(d));}})
+  .catch(function(e){console.warn('Airtable offline - local OK');});
 }
-
-// ══ ADMIN ══
+var DBK='competi_db';
+function getDB(){try{return JSON.parse(localStorage.getItem(DBK)||'[]');}catch(e){return[];}}
+function saveDB(d){try{localStorage.setItem(DBK,JSON.stringify(d));}catch(e){}}
+function addUser(u){
+  var db=getDB();
+  u.id=Date.now();
+  u.date=new Date().toLocaleDateString('fr-FR');
+  u.heure=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+  db.push(u);saveDB(db);
+  var el=document.getElementById('adminCount');
+  if(el)el.textContent=db.length;
+  return db.length;
+}
 var _lc=0,_lt=null;
 document.addEventListener('DOMContentLoaded',function(){
   var logo=document.querySelector('.nav-logo');
   if(logo){logo.addEventListener('click',function(){
     _lc++;if(_lt)clearTimeout(_lt);
     _lt=setTimeout(function(){_lc=0;},700);
-    if(_lc>=3){_lc=0;var b=document.getElementById('adminBar');b.classList.toggle('hidden');if(!b.classList.contains('hidden')){var el=document.getElementById('adminCount');if(el)el.textContent=getDB().length;}}
+    if(_lc>=3){
+      _lc=0;
+      var b=document.getElementById('adminBar');
+      if(b){b.classList.toggle('hidden');if(!b.classList.contains('hidden')){document.getElementById('adminCount').textContent=getDB().length;}}
+    }
   });}
-  var el=document.getElementById('adminCount');if(el)el.textContent=getDB().length;
+  var el=document.getElementById('adminCount');
+  if(el)el.textContent=getDB().length;
   renderPlans2();
 });
 function exportCSV(){
@@ -1428,69 +1467,82 @@ function exportCSV(){
   var h=['ID','Prenom','Nom','Email','Telephone','Pays','Ville','Profil','Domaine','Role','Date','Heure'];
   var rows=db.map(function(u){
     return[u.id,u.prenom,u.nom,u.email,u.telephone,u.pays,u.ville,u.profil,u.domaine,u.role,u.date,u.heure]
-      .map(function(v){var s=(v||'').toString().replace(new RegExp(q,'g'),q+q);return q+s+q;}).join(',');
+    .map(function(v){var s=(v||'').toString().replace(new RegExp(q,'g'),q+q);return q+s+q;}).join(',');
   });
-  var csv='\uFEFF'+h.join(',')+'\r\n'+rows.join('\r\n');
-  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='competi_inscrits.csv';a.click();
+  var blob=new Blob(['\uFEFF'+h.join(',')+'\r\n'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='inscrits.csv';a.click();
 }
 function exportXLS(){
   var db=getDB();if(!db.length){alert('Aucun inscrit.');return;}
   var h=['ID','Prenom','Nom','Email','Telephone','Pays','Ville','Profil','Domaine','Role','Date','Heure'];
   var th=h.map(function(c){return '<th style="background:#2C1A0E;color:#E8B820;padding:6px">'+c+'</th>';}).join('');
-  var rows=db.map(function(u){return '<tr>'+[u.id,u.prenom,u.nom,u.email,u.telephone,u.pays,u.ville,u.profil,u.domaine,u.role,u.date,u.heure].map(function(v){return '<td style="border:1px solid #ddd;padding:5px">'+(v||'')+'</td>';}).join('')+'</tr>';}).join('');
-  var xls='<html><head><meta charset="utf-8"></head><body><table><thead><tr>'+th+'</tr></thead><tbody>'+rows+'</tbody></table></body></html>';
-  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([xls],{type:'application/vnd.ms-excel'}));a.download='competi_inscrits.xls';a.click();
+  var rows=db.map(function(u){
+    return '<tr>'+[u.id,u.prenom,u.nom,u.email,u.telephone,u.pays,u.ville,u.profil,u.domaine,u.role,u.date,u.heure]
+    .map(function(v){return '<td style="border:1px solid #ddd;padding:5px">'+(v||'')+'</td>';}).join('')+'</tr>';
+  }).join('');
+  var blob=new Blob(['<html><head><meta charset="utf-8"></head><body><table><thead><tr>'+th+'</tr></thead><tbody>'+rows+'</tbody></table></body></html>'],{type:'application/vnd.ms-excel'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='inscrits.xls';a.click();
 }
-
-// ══ AUTH MODAL ══
-var _authRole='apprenant';
+var _role='apprenant';
 function openAuth(tab){
-  var ov=document.getElementById('authOverlay');ov.classList.add('open');document.body.style.overflow='hidden';
-  switchAuthTab(tab==='connexion'?'con':'ins');
-  document.getElementById('successIns').classList.remove('show');
-  document.getElementById('formIns').style.display='';
+  var o=document.getElementById('authOverlay');
+  if(o)o.classList.add('open');
+  document.body.style.overflow='hidden';
+  switchTab(tab==='connexion'?'con':'ins');
+  var s=document.getElementById('successIns');if(s)s.classList.remove('show');
+  var f=document.getElementById('formIns');if(f)f.style.display='';
 }
-function closeAuthModal(e){
-  if(e&&e.target!==document.getElementById('authOverlay'))return;
-  document.getElementById('authOverlay').classList.remove('open');document.body.style.overflow='';
+function closeAuth(){
+  var o=document.getElementById('authOverlay');if(o)o.classList.remove('open');
+  document.body.style.overflow='';
 }
-function switchAuthTab(t){
-  ['ins','con'].forEach(function(x){document.getElementById('tab-'+x).classList.remove('active');document.getElementById('pane-'+x).style.display='none';});
-  document.getElementById('tab-'+t).classList.add('active');document.getElementById('pane-'+t).style.display='block';
-  document.getElementById('authTitle').textContent=t==='ins'?'Rejoins Competi':'Content de te revoir !';
+function closeAuthOut(e){if(e.target===document.getElementById('authOverlay'))closeAuth();}
+function switchTab(t){
+  ['ins','con'].forEach(function(x){
+    var tb=document.getElementById('tab-'+x);if(tb)tb.classList.remove('active');
+    var pn=document.getElementById('pane-'+x);if(pn)pn.style.display='none';
+  });
+  var tb=document.getElementById('tab-'+t);if(tb)tb.classList.add('active');
+  var pn=document.getElementById('pane-'+t);if(pn)pn.style.display='block';
+  var at=document.getElementById('authTitle');
+  if(at)at.textContent=(t==='ins')?'Rejoins Competi':'Content de te revoir !';
 }
-function pickRole(card,role){document.querySelectorAll('.role-card').forEach(function(c){c.classList.remove('sel');});card.classList.add('sel');_authRole=role;}
+function pickRole(card,role){
+  document.querySelectorAll('.role-card').forEach(function(c){c.classList.remove('sel');});
+  card.classList.add('sel');_role=role;
+}
 function doInscription(){
   var prenom=(document.getElementById('r-prenom').value||'').trim();
   var nom=(document.getElementById('r-nom').value||'').trim();
   var email=(document.getElementById('r-email').value||'').trim();
   var tel=(document.getElementById('r-tel').value||'').trim();
-  var pays=document.getElementById('r-pays').value;
+  var pays=document.getElementById('r-pays').value||'';
   if(!prenom){alert('Merci de saisir ton prenom.');return;}
   if(!nom){alert('Merci de saisir ton nom.');return;}
   if(!email||email.indexOf('@')<0){alert('Email invalide.');return;}
   if(!tel){alert('Merci de saisir ton telephone.');return;}
   if(!pays){alert('Merci de choisir ton pays.');return;}
-  var user={prenom:prenom,nom:nom,email:email,telephone:tel,pays:pays,
-    ville:document.getElementById('r-ville').value,
-    profil:document.getElementById('r-profil').value,
-    domaine:document.getElementById('r-domaine').value,
-    role:_authRole,date:new Date().toLocaleDateString('fr-FR')};
-  var rang=addUser(user);
-  sendToAirtable(user);
-  document.getElementById('successInsTitle').textContent='Bienvenue '+prenom+' !';
-  document.getElementById('successInsSub').innerHTML='Tu es pionnier n<strong>'+rang+'</strong> sur Competi.<br>Role : <strong>'+(_authRole==='formateur'?'Formateur':'Apprenant')+'</strong> · Pays : <strong>'+pays+'</strong><br>On te contacte sur <strong>'+email+'</strong>';
-  document.getElementById('formIns').style.display='none';document.getElementById('successIns').classList.add('show');
+  var u={prenom:prenom,nom:nom,email:email,telephone:tel,pays:pays,
+    ville:(document.getElementById('r-ville').value||''),
+    profil:(document.getElementById('r-profil').value||''),
+    domaine:(document.getElementById('r-domaine').value||''),
+    role:_role};
+  var rang=addUser(u);
+  sendToAirtable(u);
+  var st=document.getElementById('sTitle');
+  if(st)st.textContent='Bienvenue '+prenom+' !';
+  var ss=document.getElementById('sSub');
+  if(ss)ss.innerHTML='Tu es pionnier n<strong>'+rang+'</strong> sur Competi. Role : <strong>'+(_role==='formateur'?'Formateur':'Apprenant')+'</strong>';
+  var f=document.getElementById('formIns');if(f)f.style.display='none';
+  var s=document.getElementById('successIns');if(s)s.classList.add('show');
 }
 function doConnexion(){
-  var id=(document.getElementById('l-id').value||'').trim();var pwd=(document.getElementById('l-pwd').value||'').trim();
-  if(!id||!pwd){alert('Remplis tous les champs.');return;}
+  var id=(document.getElementById('l-id').value||'').trim();
+  if(!id){alert('Remplis tous les champs.');return;}
   var found=getDB().find(function(u){return u.email===id||u.telephone===id;});
-  if(found){closeAuthModal();alert('Connexion ok ! Bienvenue '+found.prenom);}
-  else{alert('Compte introuvable. Inscris-toi !');switchAuthTab('ins');}
+  if(found){closeAuth();alert('Bienvenue '+found.prenom+' !');}
+  else{alert('Compte introuvable.');switchTab('ins');}
 }
-
-// ══ PLANS ══
 var isAnnual2=false;
 function renderPlans2(){
   var pg=document.getElementById('plansGrid2');if(!pg)return;
@@ -1498,137 +1550,131 @@ function renderPlans2(){
     var price=isAnnual2?p.annual:p.monthly;
     var pStr=price===null?'Sur devis':price===0?'Gratuit':price.toLocaleString('fr');
     var period=price===null?'':price===0?'pour toujours':isAnnual2?'/ mois annuel':'/ mois';
-    var feats=p.features.map(function(f,i){var off=p.off&&p.off[i];return '<div class="pf"><span class="'+(off?'pf-no':'pf-ok')+'">'+(off?'x':'v')+'</span>'+f+'</div>';}).join('');
-    var btnTxt=price===null?'Nous contacter':price===0?'Commencer gratuitement':'Choisir ce plan';
+    var feats=p.features.map(function(f,i){
+      var off=p.off&&p.off[i];
+      return '<div class="pf"><span class="'+(off?'pf-no':'pf-ok')+'">'+(off?'x':'v')+'</span>'+f+'</div>';
+    }).join('');
+    var btn=price===null?'Nous contacter':price===0?'Commencer gratuitement':'Choisir ce plan';
     return '<div class="plan-card'+(p.popular?' popular':'')+'">'+
       (p.popular?'<div class="plan-popular-badge">Le plus choisi</div>':'')+
-      '<div class="plan-name">'+p.name+'</div><div class="plan-price">'+pStr+(price&&price>0?'<span> FCFA</span>':'')+'</div>'+
-      '<div class="plan-period">'+period+'</div><div class="plan-desc">'+p.desc+'</div>'+
-      '<div class="plan-features">'+feats+'</div><button class="btn-plan" onclick="openAuth(\'inscription\')">'+btnTxt+'</button></div>';
+      '<div class="plan-name">'+p.name+'</div>'+
+      '<div class="plan-price">'+pStr+(price&&price>0?'<span> FCFA</span>':'')+'</div>'+
+      '<div class="plan-period">'+period+'</div>'+
+      '<div class="plan-desc">'+p.desc+'</div>'+
+      '<div class="plan-features">'+feats+'</div>'+
+      '<button class="btn-plan" onclick="openAuth(\'inscription\')">'+btn+'</button></div>';
   }).join('');
 }
 function toggleB2(){
-  isAnnual2=!isAnnual2;var t=document.getElementById('toggle2');
+  isAnnual2=!isAnnual2;
+  var t=document.getElementById('toggle2');
   if(t){if(isAnnual2)t.classList.add('annual');else t.classList.remove('annual');}
   var lm=document.getElementById('lbl-m2'),la=document.getElementById('lbl-a2');
   if(lm&&la){if(isAnnual2){la.classList.add('active');lm.classList.remove('active');}else{lm.classList.add('active');la.classList.remove('active');}}
   renderPlans2();
 }
-
-// ══ PAIEMENT ══
-var _selPayP=null;
+var _pm=null;
 function selPayP(el,m){
   document.querySelectorAll('#page-paiement .pm-radio').forEach(function(r){r.classList.remove('selected');});
-  el.classList.add('selected');_selPayP=m;
-  var ph=document.getElementById('phoneWrapP'),ca=document.getElementById('cardWrapP');
-  if(ph)ph.classList.remove('show');if(ca)ca.classList.remove('show');
-  if((m==='wave'||m==='om'||m==='mtn')&&ph)ph.classList.add('show');
-  else if(m==='visa'&&ca)ca.classList.add('show');
+  el.classList.add('selected');_pm=m;
+  var ph=document.getElementById('phoneWrapP');
+  if(ph){if(m==='wave'||m==='om'||m==='mtn')ph.classList.add('show');else ph.classList.remove('show');}
 }
 function simPayP(){
-  if(!_selPayP){alert('Choisis un moyen de paiement.');return;}
+  if(!_pm){alert('Choisis un moyen de paiement.');return;}
   var btn=document.getElementById('btnPayP');if(btn){btn.textContent='Traitement...';btn.style.opacity='0.7';}
-  setTimeout(function(){var pf=document.getElementById('payFormP'),po=document.getElementById('payOkP');if(pf)pf.style.display='none';if(po)po.classList.add('show');},2000);
+  setTimeout(function(){
+    var pf=document.getElementById('payFormP');if(pf)pf.style.display='none';
+    var po=document.getElementById('payOkP');if(po)po.style.display='block';
+  },2000);
 }
 function resetPayP(){
-  var pf=document.getElementById('payFormP'),po=document.getElementById('payOkP');
-  if(pf)pf.style.display='block';if(po)po.classList.remove('show');
+  var pf=document.getElementById('payFormP');if(pf)pf.style.display='block';
+  var po=document.getElementById('payOkP');if(po)po.style.display='none';
   var btn=document.getElementById('btnPayP');if(btn){btn.textContent='Payer maintenant';btn.style.opacity='1';}
-  document.querySelectorAll('#page-paiement .pm-radio').forEach(function(r){r.classList.remove('selected');});_selPayP=null;
+  document.querySelectorAll('#page-paiement .pm-radio').forEach(function(r){r.classList.remove('selected');});
+  _pm=null;
 }
-
-// ══ ROUTING ══
-var _spOrig=showPage;
+var _sp=showPage;
 showPage=function(id){
   document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
   var t=document.getElementById('page-'+id);
   if(t){t.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});initReveal();}
   if(id==='abonnements')setTimeout(renderPlans2,50);
 };
-var _sbOrig=submitBeta;
+var _sb=submitBeta;
 submitBeta=function(){
   var p=(document.getElementById('f-prenom').value||'').trim();
   var e=(document.getElementById('f-email').value||'').trim();
   if(!p||!e){alert('Remplis ton prenom et email.');return;}
-  var u={prenom:p,nom:'',email:e,telephone:'',pays:'',ville:'',profil:'Beta home',domaine:'',role:'apprenant',date:new Date().toLocaleDateString('fr-FR')};
-  addUser(u);
-  sendToAirtable(u);
-  document.getElementById('betaForm').style.display='none';document.getElementById('successMsg').classList.add('show');
+  var u={prenom:p,nom:'',email:e,telephone:'',pays:'',ville:'',profil:'Beta home',domaine:'',role:'apprenant'};
+  addUser(u);sendToAirtable(u);
+  var bf=document.getElementById('betaForm');if(bf)bf.style.display='none';
+  var sm=document.getElementById('successMsg');if(sm)sm.classList.add('show');
 };
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAuthModal();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAuth();});
 
 </script>
-<div class="page" id="page-quisommes">
-  <div class="qsn-hero">
-    <div class="qsn-inner">
-      <div class="qsn-tag">Notre histoire</div>
-      <h1>Nous croyons en la force du <em>capital humain</em> africain</h1>
-      <p>La competence est le levier le plus puissant du developpement. Competi est ne pour la rendre accessible a chaque ivoirien, a chaque africain — sans exception.</p>
-    </div>
-  </div>
 
+<div class="page" id="page-quisommes">
+  <div class="qsn-hero"><div class="qsn-inner">
+    <div class="qsn-tag">Notre histoire</div>
+    <h1>Nous croyons en la force du <em>capital humain</em> africain</h1>
+    <p>La comp&eacute;tence est le levier le plus puissant du d&eacute;veloppement. Comp&eacute;ti est n&eacute; pour la rendre accessible &agrave; chaque ivoirien, &agrave; chaque africain.</p>
+  </div></div>
   <section class="s reveal" style="background:var(--blanc)">
     <div class="sec-tag">Notre constat</div>
-    <div class="sec-title">Pourquoi <em>Competi</em> ?</div>
-    <div class="sec-sub" style="line-height:1.9">L'Afrique regorge de talents, d'ambition et d'energie. Ce qui manque, c'est l'acces a des formations qui correspondent vraiment a ses realites.</div>
+    <div class="sec-title">Pourquoi <em>Comp&eacute;ti</em> ?</div>
+    <div class="sec-sub">L&apos;Afrique regorge de talents. Ce qui manque, c&apos;est l&apos;acc&egrave;s &agrave; des formations qui correspondent vraiment &agrave; ses r&eacute;alit&eacute;s.</div>
     <div class="qwhy-grid">
-      <div class="qwhy-card"><div class="qwc-ico">🌍</div><div class="qwc-title">Un continent de talents sous-formes</div><div class="qwc-desc">Des millions d'ivoiriens et d'africains veulent apprendre et progresser. Mais les formations disponibles sont trop cheres, trop lointaines ou deconnectees des realites locales — OHADA, Mobile Money, marches de proximite.</div></div>
-      <div class="qwhy-card"><div class="qwc-ico">📱</div><div class="qwc-title">Le telephone comme salle de classe</div><div class="qwc-desc">Plus de 60% des africains n'ont acces a internet que via leur smartphone. Competi construit une experience pensee pour le mobile — fluide, legere, disponible meme en zone a faible connectivite.</div></div>
-      <div class="qwhy-card"><div class="qwc-ico">💰</div><div class="qwc-title">Payer en Mobile Money, apprendre en FCFA</div><div class="qwc-desc">Pas de carte bancaire. Pas de barriere. Wave, Orange Money, MTN MoMo : les memes outils du quotidien pour investir dans ta competence.</div></div>
-      <div class="qwhy-card"><div class="qwc-ico">🎓</div><div class="qwc-title">Des experts du terrain, pas des theoriciens</div><div class="qwc-desc">Nos formateurs sont des praticiens qui vivent les memes realites que toi. Leurs formations sont nees ici, pour ici — pas importees d'ailleurs.</div></div>
+      <div class="qwhy-card"><div class="qwc-ico">&#127757;</div><div class="qwc-title">Un continent de talents sous-form&eacute;s</div><div class="qwc-desc">Des millions d&apos;ivoiriens et d&apos;africains veulent progresser. Mais les formations sont trop ch&egrave;res, trop lointaines ou d&eacute;connect&eacute;es des r&eacute;alit&eacute;s locales &mdash; OHADA, Mobile Money, march&eacute;s de proximit&eacute;.</div></div>
+      <div class="qwhy-card"><div class="qwc-ico">&#128241;</div><div class="qwc-title">Le t&eacute;l&eacute;phone comme salle de classe</div><div class="qwc-desc">Plus de 60% des africains n&apos;ont acc&egrave;s &agrave; internet que via leur smartphone. Comp&eacute;ti construit une exp&eacute;rience pens&eacute;e pour le mobile &mdash; fluide, l&eacute;g&egrave;re, disponible m&ecirc;me en zone &agrave; faible connectivit&eacute;.</div></div>
+      <div class="qwhy-card"><div class="qwc-ico">&#128176;</div><div class="qwc-title">Payer en Mobile Money, apprendre en FCFA</div><div class="qwc-desc">Pas de carte bancaire. Wave, Orange Money, MTN MoMo : les m&ecirc;mes outils du quotidien pour investir dans ta comp&eacute;tence.</div></div>
+      <div class="qwhy-card"><div class="qwc-ico">&#127891;</div><div class="qwc-title">Des experts du terrain, pas des th&eacute;oriciens</div><div class="qwc-desc">Nos formateurs sont des praticiens qui vivent les m&ecirc;mes r&eacute;alit&eacute;s que toi. Leurs formations sont n&eacute;es ici, pour ici.</div></div>
     </div>
   </section>
-
   <section class="s reveal" style="background:var(--creme)">
     <div class="sec-tag">Notre boussole</div>
     <div class="sec-title">Notre <em>vision</em></div>
-    <div style="margin-top:44px">
-      <div class="vision-block">
-        <div class="vb-inner">
-          <div class="vb-tag">Vision Competi</div>
-          <div class="vb-title">Donner la competence au plus grand nombre d'ivoiriens et d'africains — parce que nous croyons en la <em>force du capital humain</em></div>
-          <div class="vb-text">Nous croyons profondement qu'une Afrique competente est une Afrique souveraine. Chaque competence acquise, chaque certification obtenue, chaque entrepreneur forme est une victoire collective. Notre ambition n'est pas de construire une simple plateforme e-learning — c'est de participer a la transformation du continent, un apprenant a la fois.</div>
-          <div class="vb-stats">
-            <div class="vbs"><div class="vbs-val">100 000</div><div class="vbs-lbl">Apprenants dont<br>50% de femmes</div></div>
-            <div class="vbs"><div class="vbs-val">200+</div><div class="vbs-lbl">Formations<br>disponibles</div></div>
-            <div class="vbs"><div class="vbs-val">1 000</div><div class="vbs-lbl">PME ivoiriennes<br>et africaines</div></div>
-            <div class="vbs"><div class="vbs-val">4 pays</div><div class="vbs-lbl">Afrique de l'Ouest<br>francophone</div></div>
-          </div>
-        </div>
+    <div style="margin-top:44px"><div class="vision-block"><div class="vb-inner">
+      <div class="vb-tag">Vision Comp&eacute;ti</div>
+      <div class="vb-title">Donner la comp&eacute;tence au plus grand nombre &mdash; parce que nous croyons en la <em>force du capital humain</em></div>
+      <div class="vb-text">Nous croyons qu&apos;une Afrique comp&eacute;tente est une Afrique souveraine. Chaque comp&eacute;tence acquise, chaque entrepreneur form&eacute; est une victoire collective. Notre ambition est de participer &agrave; la transformation du continent, un apprenant &agrave; la fois.</div>
+      <div class="vb-stats">
+        <div><div class="vbs-val">100 000</div><div class="vbs-lbl">Apprenants dont<br>50% de femmes</div></div>
+        <div><div class="vbs-val">200+</div><div class="vbs-lbl">Formations<br>disponibles</div></div>
+        <div><div class="vbs-val">1 000</div><div class="vbs-lbl">PME form&eacute;es</div></div>
+        <div><div class="vbs-val">4 pays</div><div class="vbs-lbl">Afrique de l&apos;Ouest<br>francophone</div></div>
       </div>
-    </div>
+    </div></div></div>
   </section>
-
   <section class="s reveal" style="background:var(--brun);padding:80px 52px">
     <div class="sec-tag" style="color:rgba(232,184,32,0.65)">Ce que nous faisons</div>
     <div class="sec-title" style="color:white">Nos deux <em style="color:var(--or-vif)">missions</em></div>
     <div class="missions-grid">
-      <div class="mission-card"><div class="mc-num">Mission 01</div><div class="mc-ico">🎓</div><div class="mc-title">Democratiser l'acces aux <em>competences professionnelles</em> en Afrique</div><div class="mc-desc">Rendre accessible a chaque ivoirien et a chaque africain des formations pratiques, certifiantes et ancrees dans les realites locales — peu importe la localisation, le niveau ou le revenu. Apprendre en francais, en bambara, en wolof, depuis son telephone, en payant en Mobile Money.</div></div>
-      <div class="mission-card"><div class="mc-num">Mission 02</div><div class="mc-ico">🚀</div><div class="mc-title">Valoriser et monetiser l'<em>expertise africaine</em> locale</div><div class="mc-desc">Donner aux experts locaux une plateforme pour partager leur savoir et generer des revenus durables. 70% des recettes reversees aux formateurs. Zero frais pour demarrer. L'expertise africaine merite d'etre reconnue et remuneree a sa juste valeur sur son propre continent.</div></div>
+      <div class="mission-card"><div class="mc-num">Mission 01</div><div class="mc-ico">&#127891;</div><div class="mc-title">D&eacute;mocratiser l&apos;acc&egrave;s aux <em>comp&eacute;tences professionnelles</em></div><div class="mc-desc">Rendre accessible &agrave; chaque africain des formations pratiques et certifiantes &mdash; depuis son t&eacute;l&eacute;phone, en payant en Mobile Money.</div></div>
+      <div class="mission-card"><div class="mc-num">Mission 02</div><div class="mc-ico">&#128640;</div><div class="mc-title">Valoriser et mon&eacute;tiser l&apos;<em>expertise africaine</em></div><div class="mc-desc">70% des recettes revers&eacute;es aux formateurs. Z&eacute;ro frais pour d&eacute;marrer. L&apos;expertise africaine m&eacute;rite d&apos;&ecirc;tre r&eacute;mun&eacute;r&eacute;e &agrave; sa juste valeur.</div></div>
     </div>
   </section>
-
   <section class="s reveal" style="background:var(--blanc);padding:80px 52px">
     <div class="sec-tag">Ce qui nous guide</div>
     <div class="sec-title">Nos quatre <em>valeurs</em></div>
-    <div class="sec-sub" style="line-height:1.9">Des principes non-negociables qui orientent chaque decision, chaque formation, chaque relation avec nos apprenants et formateurs.</div>
     <div class="valeurs-grid">
-      <div class="valeur-card"><div class="vc-ico">🌱</div><div class="vc-name">Simplicite</div><div class="vc-desc">Un apprentissage clair, fluide, accessible a tous independamment du niveau ou de la connexion. Pas de complexite inutile — juste ce qui compte pour progresser.</div></div>
-      <div class="valeur-card"><div class="vc-ico">🏺</div><div class="vc-name">Authenticite</div><div class="vc-desc">Des formations fideles aux realites locales. Nos exemples viennent des marches d'Abidjan, de Dakar, de Bamako — pas de manuels ecrits ailleurs pour d'autres contextes.</div></div>
-      <div class="valeur-card"><div class="vc-ico">🤝</div><div class="vc-name">Partage</div><div class="vc-desc">La transmission des savoirs par des experts du terrain. Chaque formateur construit un capital humain collectif qui appartient au continent tout entier.</div></div>
-      <div class="valeur-card"><div class="vc-ico">💡</div><div class="vc-name">Impact</div><div class="vc-desc">Des apprentissages qui transforment concretement les vies. Notre succes se mesure aux resultats reels : emploi obtenu, business lance, revenus ameliores.</div></div>
+      <div class="valeur-card"><div class="vc-ico">&#127807;</div><div class="vc-name">Simplicit&eacute;</div><div class="vc-desc">Un apprentissage clair et accessible pour tous, ind&eacute;pendamment du niveau ou de la connexion.</div></div>
+      <div class="valeur-card"><div class="vc-ico">&#127994;</div><div class="vc-name">Authenticit&eacute;</div><div class="vc-desc">Des formations fid&egrave;les aux r&eacute;alit&eacute;s locales. Nos exemples viennent des march&eacute;s d&apos;Abidjan, de Dakar, de Bamako.</div></div>
+      <div class="valeur-card"><div class="vc-ico">&#129309;</div><div class="vc-name">Partage</div><div class="vc-desc">La transmission des savoirs par des experts du terrain. Un capital humain collectif qui appartient au continent.</div></div>
+      <div class="valeur-card"><div class="vc-ico">&#128161;</div><div class="vc-name">Impact</div><div class="vc-desc">Notre succ&egrave;s se mesure aux transformations r&eacute;elles : emploi obtenu, business lanc&eacute;, revenus am&eacute;lior&eacute;s.</div></div>
     </div>
   </section>
-
   <section class="s reveal" style="background:var(--creme);padding:80px 52px;text-align:center">
-    <div class="sec-tag">Rejoins l'aventure</div>
+    <div class="sec-tag">Rejoins l&apos;aventure</div>
     <div class="sec-title">Ta place est <em>ici</em></div>
-    <div class="sec-sub" style="margin:0 auto 40px;line-height:1.9">Que tu sois apprenant, formateur, partenaire ou investisseur — l'aventure Competi a une place pour toi.</div>
+    <div class="sec-sub" style="margin:0 auto 40px;line-height:1.9">Que tu sois apprenant, formateur, partenaire ou investisseur.</div>
     <div class="aventure-grid">
-      <div class="aventure-card"><div class="ac-ico">🎓</div><div class="ac-title">Tu veux apprendre</div><div class="ac-desc">Rejoins les premiers pionniers. 3 mois d'acces gratuit pour les 200 premiers inscrits.</div><span class="ac-btn" onclick="openAuth('inscription')">S'inscrire gratuitement →</span></div>
-      <div class="aventure-card"><div class="ac-ico">🧑‍🏫</div><div class="ac-title">Tu veux enseigner</div><div class="ac-desc">Partage ton expertise et genere 70% des revenus de tes cours.</div><span class="ac-btn" onclick="showPage('formateur')">Devenir formateur →</span></div>
-      <div class="aventure-card"><div class="ac-ico">🏢</div><div class="ac-title">Tu representes une organisation</div><div class="ac-desc">Partenariat, formation d'equipes ou co-certification ? Parlons-en.</div><span class="ac-btn" onclick="window.location.href='mailto:hello@competi.africa'">Nous contacter →</span></div>
-      <div class="aventure-card"><div class="ac-ico">💼</div><div class="ac-title">Tu es investisseur</div><div class="ac-desc">Competi est en phase de levee de fonds. Investis dans le capital humain africain.</div><span class="ac-btn" onclick="window.location.href='mailto:hello@competi.africa'">Demander le pitch →</span></div>
+      <div class="aventure-card"><div class="ac-ico">&#127891;</div><div class="ac-title">Tu veux apprendre</div><div class="ac-desc">3 mois gratuits pour les 200 premiers pionniers.</div><span class="ac-btn" onclick="openAuth('inscription')">S&apos;inscrire gratuitement &rarr;</span></div>
+      <div class="aventure-card"><div class="ac-ico">&#129489;&#8205;&#127979;</div><div class="ac-title">Tu veux enseigner</div><div class="ac-desc">70% des revenus de tes cours, z&eacute;ro frais pour d&eacute;marrer.</div><span class="ac-btn" onclick="showPage('formateur')">Devenir formateur &rarr;</span></div>
+      <div class="aventure-card"><div class="ac-ico">&#127970;</div><div class="ac-title">Une organisation</div><div class="ac-desc">Partenariat, formation d&apos;&eacute;quipes ou co-certification.</div><span class="ac-btn" onclick="window.location.href='mailto:hello@competi.africa'">Nous contacter &rarr;</span></div>
+      <div class="aventure-card"><div class="ac-ico">&#128188;</div><div class="ac-title">Investisseur</div><div class="ac-desc">Investis dans le capital humain africain.</div><span class="ac-btn" onclick="window.location.href='mailto:hello@competi.africa'">Demander le pitch &rarr;</span></div>
     </div>
   </section>
 </div>
@@ -1637,12 +1683,12 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAuthMod
   <div style="padding:140px 52px 50px;background:linear-gradient(135deg,var(--creme),var(--blanc))">
     <div class="sec-tag">Abonnements</div>
     <div class="sec-title" style="font-size:clamp(2rem,3vw,2.8rem)">Choisis ton <em>plan</em></div>
-    <div class="sec-sub">Acces illimite ou paiement a l'unite — en FCFA, par Mobile Money.</div>
+    <div class="sec-sub">Acc&egrave;s illimit&eacute; ou paiement &agrave; l&apos;unit&eacute; &mdash; en FCFA, par Mobile Money.</div>
   </div>
   <section class="s" style="background:var(--blanc);padding-top:20px">
     <div class="pricing-toggle">
       <span class="toggle-label active" id="lbl-m2">Mensuel</span>
-      <button class="toggle-switch" id="toggle2" onclick="toggleB2()"><div class="toggle-knob" id="knob2"></div></button>
+      <button class="toggle-switch" id="toggle2" onclick="toggleB2()"><div class="toggle-knob"></div></button>
       <span class="toggle-label" id="lbl-a2">Annuel</span>
       <span class="eco-badge">-20%</span>
     </div>
@@ -1654,104 +1700,96 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAuthMod
   <div style="padding:140px 52px 50px;background:linear-gradient(135deg,var(--creme),var(--blanc))">
     <div class="sec-tag">Paiement</div>
     <div class="sec-title" style="font-size:clamp(2rem,3vw,2.8rem)">Paye comme <em>tu veux</em></div>
-    <div class="sec-sub">Wave, Orange Money, MTN MoMo ou Visa — securise en FCFA.</div>
+    <div class="sec-sub">Wave, Orange Money, MTN MoMo ou Visa &mdash; s&eacute;curis&eacute; en FCFA.</div>
   </div>
   <section class="s" style="background:var(--blanc);padding-top:20px">
     <div class="pay-grid">
       <div>
         <div class="pay-methods-list">
-          <div class="pay-method"><div class="pm-logo">💳</div><div class="pm-info"><strong>Wave</strong><span>CI, SN, ML, BF · 0% frais</span></div><div class="pm-ok">✓</div></div>
-          <div class="pay-method"><div class="pm-logo">🟠</div><div class="pm-info"><strong>Orange Money</strong><span>CI, SN, ML, GN, CMR</span></div><div class="pm-ok">✓</div></div>
-          <div class="pay-method"><div class="pm-logo">🟡</div><div class="pm-info"><strong>MTN MoMo</strong><span>CI, GH, CM, BJ</span></div><div class="pm-ok">✓</div></div>
-          <div class="pay-method"><div class="pm-logo">💳</div><div class="pm-info"><strong>Visa / Mastercard</strong><span>3D Secure</span></div><div class="pm-ok">✓</div></div>
-        </div>
-        <div style="margin-top:18px;background:var(--creme);border-radius:10px;padding:16px;border:1.5px solid var(--gris-border)">
-          <div style="font-size:0.67rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--gris-light);margin-bottom:8px">Integration via</div>
-          <div class="api-row"><span class="api-badge">CinetPay</span><span class="api-badge">Kkiapay</span><span class="api-badge">Stripe</span></div>
+          <div class="pay-method"><div class="pm-logo">&#128179;</div><div class="pm-info"><strong>Wave</strong><span>CI, SN, ML &middot; 0% frais</span></div><div class="pm-ok">&#10003;</div></div>
+          <div class="pay-method"><div class="pm-logo">&#128992;</div><div class="pm-info"><strong>Orange Money</strong><span>CI, SN, ML, CMR</span></div><div class="pm-ok">&#10003;</div></div>
+          <div class="pay-method"><div class="pm-logo">&#128993;</div><div class="pm-info"><strong>MTN MoMo</strong><span>CI, GH, CM, BJ</span></div><div class="pm-ok">&#10003;</div></div>
+          <div class="pay-method"><div class="pm-logo">&#128179;</div><div class="pm-info"><strong>Visa / Mastercard</strong><span>3D Secure</span></div><div class="pm-ok">&#10003;</div></div>
         </div>
       </div>
       <div class="pay-demo-card">
         <div id="payFormP">
           <div class="pd-title">Simulation de paiement</div>
-          <div class="pd-sub">Demonstration — aucun debit reel</div>
+          <div class="pd-sub">D&eacute;monstration &mdash; aucun d&eacute;bit r&eacute;el</div>
           <div class="pd-amount-box"><label>Montant</label><div class="pd-amnt">9 900<span>FCFA</span></div></div>
           <div class="pm-radios">
-            <label class="pm-radio" onclick="selPayP(this,'wave')"><input type="radio" name="pmp"><span class="pm-radio-ico">💳</span><strong>Wave</strong><span class="pm-fee">0%</span></label>
-            <label class="pm-radio" onclick="selPayP(this,'om')"><input type="radio" name="pmp"><span class="pm-radio-ico">🟠</span><strong>Orange Money</strong><span class="pm-fee">+1%</span></label>
-            <label class="pm-radio" onclick="selPayP(this,'mtn')"><input type="radio" name="pmp"><span class="pm-radio-ico">🟡</span><strong>MTN MoMo</strong><span class="pm-fee">+1%</span></label>
-            <label class="pm-radio" onclick="selPayP(this,'visa')"><input type="radio" name="pmp"><span class="pm-radio-ico">💳</span><strong>Visa</strong><span class="pm-fee">+2.5%</span></label>
+            <label class="pm-radio" onclick="selPayP(this,'wave')"><input type="radio" name="pmp"><span class="pm-radio-ico">&#128179;</span><strong>Wave</strong><span class="pm-fee">0%</span></label>
+            <label class="pm-radio" onclick="selPayP(this,'om')"><input type="radio" name="pmp"><span class="pm-radio-ico">&#128992;</span><strong>Orange Money</strong><span class="pm-fee">+1%</span></label>
+            <label class="pm-radio" onclick="selPayP(this,'mtn')"><input type="radio" name="pmp"><span class="pm-radio-ico">&#128993;</span><strong>MTN MoMo</strong><span class="pm-fee">+1%</span></label>
+            <label class="pm-radio" onclick="selPayP(this,'visa')"><input type="radio" name="pmp"><span class="pm-radio-ico">&#128179;</span><strong>Visa</strong><span class="pm-fee">+2.5%</span></label>
           </div>
-          <div class="pd-input-wrap" id="phoneWrapP"><label>Numero Mobile Money</label><input type="tel" placeholder="+225 07 00 00 00 00"></div>
-          <div class="pd-input-wrap" id="cardWrapP">
-            <div><label>Numero de carte</label><input type="text" placeholder="0000 0000 0000 0000" maxlength="19"></div>
-            <div class="card-duo"><div><label>Expiration</label><input type="text" placeholder="MM/AA"></div><div><label>CVV</label><input type="text" placeholder="123"></div></div>
-          </div>
+          <div class="pd-input-wrap" id="phoneWrapP"><label>Num&eacute;ro Mobile Money</label><input type="tel" placeholder="+225 07 00 00 00 00"></div>
           <button class="btn-payer" id="btnPayP" onclick="simPayP()">Payer maintenant</button>
-          <div class="pd-secure">Paiement 100% securise · PCI-DSS</div>
+          <div class="pd-secure">Paiement 100% s&eacute;curis&eacute;</div>
         </div>
-        <div class="pay-ok" id="payOkP">
-          <div class="pay-ok-ico">✅</div>
-          <div class="pay-ok-title">Paiement reussi !</div>
-          <div class="pay-ok-sub">Acces immediat a ta formation.</div>
-          <button style="margin-top:16px;background:var(--terre);color:white;border:none;padding:10px 22px;border-radius:6px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:0.8rem;cursor:pointer" onclick="resetPayP()">Nouveau paiement</button>
+        <div id="payOkP" style="display:none;text-align:center;padding:40px 20px">
+          <div style="font-size:3rem">&#9989;</div>
+          <div style="font-size:1.2rem;font-weight:800;color:var(--brun);margin:12px 0 8px">Paiement r&eacute;ussi !</div>
+          <div style="font-size:0.85rem;color:var(--gris)">Acc&egrave;s imm&eacute;diat &agrave; ta formation.</div>
+          <button style="margin-top:16px;background:var(--terre);color:white;border:none;padding:10px 22px;border-radius:6px;font-family:inherit;font-weight:700;font-size:0.8rem;cursor:pointer" onclick="resetPayP()">Nouveau paiement</button>
         </div>
       </div>
     </div>
   </section>
 </div>
 
-<div class="auth-overlay" id="authOverlay" onclick="closeAuthModal(event)">
+<div class="auth-overlay" id="authOverlay" onclick="closeAuthOut(event)">
   <div class="auth-sheet" onclick="event.stopPropagation()">
     <div class="auth-header">
       <div>
-        <div style="font-size:1.25rem;font-weight:800;color:var(--brun)" id="authTitle">Rejoins Competi</div>
+        <div style="font-size:1.25rem;font-weight:800;color:var(--brun)" id="authTitle">Rejoins Comp&eacute;ti</div>
         <div style="font-size:0.78rem;color:var(--gris-light);margin-top:3px">La plateforme de formation made in Africa</div>
       </div>
-      <button class="auth-close" onclick="closeAuthModal()">x</button>
+      <button class="auth-close" onclick="closeAuth()">&#215;</button>
     </div>
     <div class="auth-tabs">
-      <button class="auth-tab active" id="tab-ins" onclick="switchAuthTab('ins')">S'inscrire</button>
-      <button class="auth-tab" id="tab-con" onclick="switchAuthTab('con')">Se connecter</button>
+      <button class="auth-tab active" id="tab-ins" onclick="switchTab('ins')">S'inscrire</button>
+      <button class="auth-tab" id="tab-con" onclick="switchTab('con')">Se connecter</button>
     </div>
     <div class="auth-body">
       <div id="pane-ins">
         <div class="auth-form" id="formIns">
           <div style="font-size:0.8rem;font-weight:700;color:var(--brun)">Je suis...</div>
           <div class="role-grid">
-            <div class="role-card sel" onclick="pickRole(this,'apprenant')"><input type="radio" name="role" checked><div class="rc-ico">🎓</div><div class="rc-lbl">Apprenant</div><div class="rc-sub">Je veux me former</div></div>
-            <div class="role-card" onclick="pickRole(this,'formateur')"><input type="radio" name="role"><div class="rc-ico">🧑‍🏫</div><div class="rc-lbl">Formateur</div><div class="rc-sub">Je veux enseigner</div></div>
+            <div class="role-card sel" onclick="pickRole(this,'apprenant')"><input type="radio" name="role" checked><div class="rc-ico">&#127891;</div><div class="rc-lbl">Apprenant</div><div class="rc-sub">Je veux me former</div></div>
+            <div class="role-card" onclick="pickRole(this,'formateur')"><input type="radio" name="role"><div class="rc-ico">&#129489;</div><div class="rc-lbl">Formateur</div><div class="rc-sub">Je veux enseigner</div></div>
           </div>
           <div class="af-row">
-            <div class="af"><label>Prenom *</label><input type="text" placeholder="Ton prenom" id="r-prenom"></div>
-            <div class="af"><label>Nom *</label><input type="text" placeholder="Ton nom" id="r-nom"></div>
+            <div class="af"><label>Pr&eacute;nom *</label><input type="text" id="r-prenom" placeholder="Ton prenom"></div>
+            <div class="af"><label>Nom *</label><input type="text" id="r-nom" placeholder="Ton nom"></div>
           </div>
-          <div class="af"><label>Email *</label><input type="email" placeholder="ton@email.com" id="r-email"></div>
-          <div class="af"><label>Telephone Mobile Money *</label><input type="tel" placeholder="+225 07 00 00 00 00" id="r-tel"></div>
+          <div class="af"><label>Email *</label><input type="email" id="r-email" placeholder="ton@email.com"></div>
+          <div class="af"><label>T&eacute;l&eacute;phone *</label><input type="tel" id="r-tel" placeholder="+225 07 00 00 00 00"></div>
           <div class="af-row">
             <div class="af"><label>Pays *</label><select id="r-pays"><option value="">Choisir...</option><option>Cote d'Ivoire</option><option>Senegal</option><option>Mali</option><option>Burkina Faso</option><option>Guinee</option><option>Togo</option><option>Benin</option><option>Cameroun</option><option>Autre</option></select></div>
-            <div class="af"><label>Ville</label><input type="text" placeholder="Ex: Abidjan" id="r-ville"></div>
+            <div class="af"><label>Ville</label><input type="text" id="r-ville" placeholder="Ex: Abidjan"></div>
           </div>
           <div class="af-row">
             <div class="af"><label>Profil</label><select id="r-profil"><option value="">Je suis...</option><option>Etudiant(e)</option><option>Professionnel(le)</option><option>Entrepreneur(e)</option><option>Demandeur(se) d'emploi</option><option>Formateur / Expert</option><option>Autre</option></select></div>
             <div class="af"><label>Domaine</label><select id="r-domaine"><option value="">Choisir...</option><option>Business</option><option>Marketing Digital</option><option>Tech et Numerique</option><option>Finance et OHADA</option><option>Agriculture</option><option>Soft Skills</option><option>Design</option><option>Sante</option></select></div>
           </div>
-          <button class="btn-auth terre" onclick="doInscription()">Creer mon compte beta</button>
+          <button class="btn-auth terre" onclick="doInscription()">Cr&eacute;er mon compte b&eacute;ta</button>
           <div class="auth-note">3 mois gratuits pour les 200 premiers pionniers</div>
         </div>
         <div class="auth-success" id="successIns">
-          <div class="auth-success-ico">🎉</div>
-          <div class="auth-success-title" id="successInsTitle">Bienvenue !</div>
-          <div class="auth-success-sub" id="successInsSub">Tu fais partie des pionniers Competi.</div>
-          <button class="btn-auth terre" style="margin-top:20px;width:auto;padding:11px 28px" onclick="closeAuthModal()">Parfait, merci !</button>
+          <div class="auth-success-ico">&#127881;</div>
+          <div class="auth-success-title" id="sTitle">Bienvenue !</div>
+          <div class="auth-success-sub" id="sSub">Tu fais partie des pionniers Competi.</div>
+          <button class="btn-auth terre" style="margin-top:20px;width:auto;padding:11px 28px" onclick="closeAuth()">Parfait, merci !</button>
         </div>
       </div>
       <div id="pane-con" style="display:none">
         <div class="auth-form">
-          <div class="af"><label>Email ou telephone</label><input type="text" placeholder="ton@email.com ou +225..." id="l-id"></div>
-          <div class="af"><label>Mot de passe</label><input type="password" placeholder="..." id="l-pwd"></div>
+          <div class="af"><label>Email ou t&eacute;l&eacute;phone</label><input type="text" id="l-id" placeholder="ton@email.com"></div>
+          <div class="af"><label>Mot de passe</label><input type="password" id="l-pwd" placeholder="..."></div>
           <button class="btn-auth terre" onclick="doConnexion()">Se connecter</button>
           <div class="auth-divider"><span>ou</span></div>
-          <button class="btn-auth outline" onclick="switchAuthTab('ins')">Creer un compte gratuitement</button>
+          <button class="btn-auth outline" onclick="switchTab('ins')">Cr&eacute;er un compte gratuitement</button>
         </div>
       </div>
     </div>
